@@ -1,5 +1,7 @@
 # Cardápio Digital
 
+![Tela do cardapio](cardapio.png)
+
 Cardápio online para restaurantes, lanchonetes e delivery, com pedido montado pelo cliente e enviado organizado pelo WhatsApp — sem PDF desatualizado e sem pedido confuso na conversa.
 
 ## O problema
